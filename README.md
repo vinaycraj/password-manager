@@ -2,6 +2,12 @@
 
 A local password manager with an encrypted vault, a Django API backend, a React frontend, and a command-line interface. Credentials are stored locally in an encrypted vault file rather than in a cloud database.
 
+## Screenshot
+
+![Encrypted Password Manager vault screen with demo entries and masked passwords](docs/screenshot.svg)
+
+_Demo data shown; passwords are masked._
+
 ## Features
 
 - Create and unlock a local vault with a master password
