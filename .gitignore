@@ -1,0 +1,22 @@
+# Local encrypted vault data — never commit
+vault_data/
+*.enc
+salt.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
